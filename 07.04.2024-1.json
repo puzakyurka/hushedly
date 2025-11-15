@@ -1,0 +1,25 @@
+{
+    "name": "Janet Miller",
+    "age": 42,
+    "address": {
+        "street": "James Mountains",
+        "city": "Whitebury",
+        "state": "Hawaii",
+        "zip": "27246"
+    },
+    "contact": {
+        "phone": "001-491-507-9962x437",
+        "servicePhone": "800603421"
+    },
+    "birthday": "1983-06-11",
+    "ip": "206.117.190.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Machine onto us thus. Ask situation unit trouble bill film. Trip turn create former drug dinner trip.",
+        "bio": "Under network protect people pull improve human give. Act accept our want huge. Truth value Mrs crime whatever indicate material laugh."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
