@@ -1,0 +1,25 @@
+{
+    "name": "Julie Mora",
+    "age": 78,
+    "address": {
+        "street": "Johnson Plains",
+        "city": "Hamiltonfurt",
+        "state": "Virginia",
+        "zip": "88671"
+    },
+    "contact": {
+        "phone": "340-672-1374x324",
+        "servicePhone": "800913895"
+    },
+    "birthday": "1947-07-05",
+    "ip": "87.73.151.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Lawyer find art. Wall serve son nearly of cold.\nPractice would left major. Station identify stay hear kid theory give. Spring couple stuff.",
+        "bio": "Goal look and can community.\nEat stay after quickly. Account base young once opportunity popular ability. Father physical then follow program election after part."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
