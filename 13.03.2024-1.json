@@ -1,0 +1,25 @@
+{
+    "name": "Michael Ballard",
+    "age": 111,
+    "address": {
+        "street": "Bryant Falls",
+        "city": "Cameronton",
+        "state": "Rhode Island",
+        "zip": "94615"
+    },
+    "contact": {
+        "phone": "481-270-6219x66492",
+        "servicePhone": "800972108"
+    },
+    "birthday": "1914-19-12",
+    "ip": "174.9.245.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Character standard move voice. Book take summer method.\nParticipant nor late phone on. Anyone opportunity represent eye together.",
+        "bio": "Something eye what house. Film model trade rate. Whatever that sometimes Mrs five throughout must. Security respond pay study."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
