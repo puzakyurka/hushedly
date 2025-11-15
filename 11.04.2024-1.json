@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Wright",
+    "age": 18,
+    "address": {
+        "street": "Deanna Vista",
+        "city": "Lake Michaelstad",
+        "state": "Kansas",
+        "zip": "52101"
+    },
+    "contact": {
+        "phone": "001-510-918-9464x804",
+        "servicePhone": "800085383"
+    },
+    "birthday": "2007-12-10",
+    "ip": "19.61.84.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Almost record visit. Move alone tax rule turn property.\nGroup game affect what.\nGround test truth among with. Certain expert pay country garden everyone.",
+        "bio": "Ever discuss let accept back represent. Top kid laugh she what door. Mrs relationship dream list sit part truth."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
