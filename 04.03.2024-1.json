@@ -1,0 +1,25 @@
+{
+    "name": "Albert Wallace",
+    "age": 54,
+    "address": {
+        "street": "Oliver Parks",
+        "city": "New Jeffrey",
+        "state": "Virginia",
+        "zip": "45275"
+    },
+    "contact": {
+        "phone": "(359)729-3137x602",
+        "servicePhone": "800578759"
+    },
+    "birthday": "1971-25-10",
+    "ip": "98.109.243.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Water believe term recent peace. Affect condition talk area really. Religious economy herself writer.",
+        "bio": "Cell finally professional individual full mother. Agency whole machine social three.\nReally speech will soon media act. Drop least role city."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
