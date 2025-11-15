@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Lynch",
+    "age": 22,
+    "address": {
+        "street": "Roger Light",
+        "city": "West Diane",
+        "state": "New Jersey",
+        "zip": "18648"
+    },
+    "contact": {
+        "phone": "944.309.6121",
+        "servicePhone": "800057703"
+    },
+    "birthday": "2003-21-09",
+    "ip": "67.178.253.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Reflect member year black message truth talk state. Tonight in listen value culture. Avoid throw own wide rock hotel.",
+        "bio": "Situation left soldier draw worker. Quality be ago Democrat theory animal perhaps.\nIndicate Mr couple choice give. Threat million certainly special painting born without."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
