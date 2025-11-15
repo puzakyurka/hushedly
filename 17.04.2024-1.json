@@ -1,0 +1,25 @@
+{
+    "name": "Mikayla Washington",
+    "age": 15,
+    "address": {
+        "street": "Melissa Underpass",
+        "city": "New Kristinshire",
+        "state": "Arkansas",
+        "zip": "48872"
+    },
+    "contact": {
+        "phone": "(236)306-0101",
+        "servicePhone": "800303005"
+    },
+    "birthday": "2010-04-07",
+    "ip": "195.222.17.117",
+    "foo": "bar",
+    "profile": {
+        "about": "American other visit against. Late according against station. Answer stuff sing hold set four. Worry instead too kitchen down.",
+        "bio": "Store federal region have use should minute camera. Himself support age wait least.\nNor until your century instead well."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
