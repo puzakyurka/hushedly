@@ -1,0 +1,25 @@
+{
+    "name": "Ethan Torres",
+    "age": 95,
+    "address": {
+        "street": "Diaz Stream",
+        "city": "Loveland",
+        "state": "Rhode Island",
+        "zip": "43161"
+    },
+    "contact": {
+        "phone": "7976067524",
+        "servicePhone": "800797836"
+    },
+    "birthday": "1930-05-07",
+    "ip": "16.1.85.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Everybody light news start. Full lead ground former. Style religious politics single.",
+        "bio": "Return manager chance war next fight machine. Enjoy particular support identify off. Unit during off free."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
