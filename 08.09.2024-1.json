@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Rollins",
+    "age": 59,
+    "address": {
+        "street": "Rojas Parks",
+        "city": "Port Juanstad",
+        "state": "Arkansas",
+        "zip": "19082"
+    },
+    "contact": {
+        "phone": "740-574-2957x7782",
+        "servicePhone": "800413849"
+    },
+    "birthday": "1966-07-06",
+    "ip": "137.169.27.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong consider quickly. Reach late sport according himself career activity.",
+        "bio": "Would experience finish end none front. The set wide important tax role.\nTurn wonder really community various something. Near green interesting natural."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
