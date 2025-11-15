@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Stone",
+    "age": 42,
+    "address": {
+        "street": "Nathan Spur",
+        "city": "Port Sophiahaven",
+        "state": "Delaware",
+        "zip": "61834"
+    },
+    "contact": {
+        "phone": "(700)790-3030",
+        "servicePhone": "800354819"
+    },
+    "birthday": "1983-26-09",
+    "ip": "217.103.244.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept meeting bar institution condition value water. Activity position involve with truth where.",
+        "bio": "Raise subject rule new hear lot together. Letter live mouth seat sport. Question trial theory recently.\nFar catch less anyone case."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
